@@ -1,0 +1,4 @@
+from qc_uploader import QcUploader, make_sql_qc, make_speed_qc
+
+token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6InZlcmlkaWFfMDRAdmVyaWRpYWRhdGEuY29tIiwiZXhwIjoxNzk1OTk5NDQzfQ.j0n2KaRcW3JI7t1yJNzs1EyVNR4_KWBNjLne4i94Q2A"
+print(QcUploader(token=token,).get_seed_tactic(seed_id=1952210140188315650))

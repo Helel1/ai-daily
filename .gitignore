@@ -1,0 +1,24 @@
+# 编辑器和本地会话
+.idea/
+.pi/
+
+# 运行产物
+logs/
+__pycache__/
+*.py[cod]
+*.log
+
+# 本地凭证和环境配置
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 抓包导出文件可能包含 Cookie、Token 或请求头
+reqable/*.curl.txt
+
+# Windows 特殊占位文件
+nul
